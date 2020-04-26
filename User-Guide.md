@@ -1,7 +1,7 @@
 # User Guide
 This is a guide on how to use Outdoor Discovery, as well as a list of security notes and disclaimers related to our software. Please be sure to read the guide thoroughly!
 
-## Table of Contents (for users)
+## Table of Contents
 - [Making an account](#making-an-account)
 - [Signing in](#signing-in)
 - [Viewing your profile](#viewing-your-profile)
