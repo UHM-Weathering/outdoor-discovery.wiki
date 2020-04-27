@@ -2,11 +2,24 @@
 This is a guide on how to use Outdoor Discovery, as well as a list of security notes and disclaimers related to our software. Please be sure to read the guide thoroughly!
 
 ## Table of Contents
+- [Installation](#installation)
 - [Making an account](#making-an-account)
 - [Signing in](#signing-in)
 - [Viewing your profile](#viewing-your-profile)
 - [Registering for events](#registering-for-events)
+- [Security notes and disclaimers](#security-notes-and-disclaimers)
 - [Creating and editing events](#creating-and-editing-events)
+
+## Installation
+To install Outdoor Discovery, you must first have web server with MySQL and PHP installed.  We recommend using a LAMP stack on Ubuntu 18.04.
+
+Next, download the latest release of Outdoor Discovery and upload it to the parent directory of the web root.  The web root will vary depending on the system, but is usually /var/www/html by default on Linux.  For example, if your web root is /var/www/html, upload Outdoor Discovery to /var/www.  Note that you may have to change the name of the /html directory in the Outdoor Discovery source to match that of your web root.  It is important that you upload 
+
+Next, create a database in MySQL for the project.  We recommend using phpMyAdmin for this, however, you can use other tools.  Once the database is created, load the SQL schema and data provided in /outdoor_discovery.sql.  We recommend that you also create a non-root MySQL user with access only to this database.
+
+Next, modify line 9 of /includes/database.php to the database connection settings of your setup, using the template provided as a reference.
+
+At this point, your installation of Outdoor Discovery is complete!  You can access the website by navigating to the server's IP address in your web browser.
 
 ## Making an account
 To set up an account, click on the blue 'Sign up today!' button on our home page, pictured below.
@@ -46,6 +59,13 @@ To create an event, click on the 'Add Event' tab in the top navigation bar. This
 
 To edit an event, click on the 'Events' tab in the top navigation bar. This will take you to the existing events page, where you will see gray 'Edit Event' buttons next to each event. Click the corresponding event's button to edit the event's details.
 <picture>
+
+## Security notes and disclaimers
+Outdoor discovery was designed to have most of it's files not accessible to end users, i.e. located outside of the web root.  Care should be taken to ensure that only the files in the /html directory are accessible to the end user.
+
+As with any open-source project, there is an inherent security risk of having your password related functions being part of the public record.  Therefore, password related functions in /includes/user.php should be modified by a competent web developer.
+
+Outdoor Discovery is provided "as-is" with no guarantees of completeness, accuracy, usefulness or timeliness, and without any warranties of any kind, express or implied.  Use Outdoor discovery at your own risk, we cannot be held responsible for any damages resulting from use.
 
 ## Copyright
 Copyright 2020 Team Weathering
