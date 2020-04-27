@@ -25,10 +25,10 @@ At this point, your installation of Outdoor Discovery is complete!  You can acce
 By default, an admin account is provided.  Email: "admin@hawaii.edu" Password: "asdfASDF1".  We recommend that you change these login credentials.
 
 To set up an account, click on the blue 'Sign up today!' button on our home page, pictured below.
-![alt text](https://github.com/UHM-Weathering/outdoor-discovery/tree/master/html/images/homepage "Home")
+![alt text](https://raw.githubusercontent.com/UHM-Weathering/outdoor-discovery/master/html/images/homepage.PNG "Home")
 
 From there, you will be taken to a short form where you will give your email and a suitable password of your choice. Your password must be at least 8 characters long and contain at least 1 uppercase letter, 1 lowercase letter, and 1 digit. When you've completed filling out the fields, simply click the blue 'Register' button.
-![alt text](https://github.com/UHM-Weathering/outdoor-discovery/tree/master/html/images/signup.PNG "Sign Up")
+![alt text](https://raw.githubusercontent.com/UHM-Weathering/outdoor-discovery/master/html/images/signup.PNG "Sign Up")
 
 Once you register your account, you will be taken to your profile page, pictured below. To learn more about your profile page, more information is included [below](#viewing-your-profile).
 
@@ -36,31 +36,31 @@ Once you register your account, you will be taken to your profile page, pictured
 Signing in is simple. On the home page, click on the blue 'Sign In' button in the upper right hand corner.
 
 You will be prompted to enter your email and password that you specified when you initially registered your account. After entering this information, click the blue 'Submit' button.
-![alt text](https://github.com/UHM-Weathering/outdoor-discovery/tree/master/html/images/login.PNG "Sign In")
+![alt text](https://raw.githubusercontent.com/UHM-Weathering/outdoor-discovery/master/html/images/login.PNG "Sign In")
 
 To sign out, click the blue 'Sign Out' button in the upper right hand corner.
 
 ## Viewing your profile
 You are initially taken to your profile page when you sign in. However, if you have navigated away from your profile, you can click on the 'Profile' tab in the top navigation bar.
-![alt text](https://github.com/UHM-Weathering/outdoor-discovery/tree/master/html/images/profile.PNG "Profile")
+![alt text](https://raw.githubusercontent.com/UHM-Weathering/outdoor-discovery/master/html/images/profile.PNG "Profile")
 
 Your profile will display your account information and which events you have signed up for. From your profile, you can un-register from an event that you have chosen by clicking the gray 'Unregister' button next to the corresponding event.
 
 ## Registering for events
 To register for an event, click on the 'Events' tab in the top navigation bar. This will take you to a page of available events to sign up for. Scrolling through this page will allow the user to view which events are available. To view a specific event's details, simply click on an event's title.
-![alt text](https://github.com/UHM-Weathering/outdoor-discovery/tree/master/html/images/eventlist.PNG "Event List")
+![alt text](https://raw.githubusercontent.com/UHM-Weathering/outdoor-discovery/master/html/images/eventlist.PNG "Event List")
 
 This will bring up a new page that shows the description and cost for that particular event, as well as how many available spaces are left.
-![alt text](https://github.com/UHM-Weathering/outdoor-discovery/tree/master/html/images/eventinfo.PNG "Event Info")
+![alt text](https://raw.githubusercontent.com/UHM-Weathering/outdoor-discovery/master/html/images/eventinfo.PNG "Event Info")
 
 ## Creating and editing events
 To create or edit an event, you must be logged in to an admin account.
 
 To create an event, click on the 'Add Event' tab in the top navigation bar. This will take you to a form which will request the event name and details. When you are finished filling out all the fields, click the 'Create Event' button at the bottom of the form.
-![alt text](https://github.com/UHM-Weathering/outdoor-discovery/tree/master/html/images/addevent.PNG "Add Event")
+![alt text](https://raw.githubusercontent.com/UHM-Weathering/outdoor-discovery/master/html/images/addevent.PNG "Add Event")
 
 To edit an event, click on the 'Events' tab in the top navigation bar. This will take you to the existing events page, where you will see gray 'Edit Event' buttons next to each event. Click the corresponding event's button to edit the event's details.
-![alt text](https://github.com/UHM-Weathering/outdoor-discovery/tree/master/html/images/editevent.PNG "Edit Event")
+![alt text](https://raw.githubusercontent.com/UHM-Weathering/outdoor-discovery/master/html/images/editevent.PNG "Edit Event")
 
 ## Security notes and disclaimers
 Outdoor discovery was designed to have most of it's files not accessible to end users, i.e. located outside of the web root.  Care should be taken to ensure that only the files in the /html directory are accessible to the end user.
