@@ -33,24 +33,24 @@ From there, you will be taken to a short form where you will give your email and
 Once you register your account, you will be taken to your profile page, pictured below. To learn more about your profile page, more information is included [below](#viewing-your-profile).
 
 ## Signing in
-Signing in is simple. On the home page, click on the blue 'Sign In' button in the upper right hand corner, pictured below.
-<picture>
+Signing in is simple. On the home page, click on the blue 'Sign In' button in the upper right hand corner.
 
 You will be prompted to enter your email and password that you specified when you initially registered your account. After entering this information, click the blue 'Submit' button.
-<picture>
+![](https://github.com/outdoor-discovery/html/images/login "Sign In")
 
 To sign out, click the blue 'Sign Out' button in the upper right hand corner.
-<picture>
 
 ## Viewing your profile
 You are initially taken to your profile page when you sign in. However, if you have navigated away from your profile, you can click on the 'Profile' tab in the top navigation bar.
 <picture>
 
 Your profile will display your account information and which events you have signed up for. From your profile, you can un-register from an event that you have chosen by clicking the gray 'Unregister' button next to the corresponding event.
-<picture>
 
 ## Registering for events
-To register for an event, click on the 'Events' tab in the top navigation bar. This will take you to a page of available events to sign up for. Scrolling through this page will allow the user to view an event's description, location, and additional details. To sign up for an event, click on the blue 'Buy Tickets' button on the right-hand side next to the corresponding event.
+To register for an event, click on the 'Events' tab in the top navigation bar. This will take you to a page of available events to sign up for. Scrolling through this page will allow the user to view which events are available. To view a specific event's details, simply click on an event's title.
+<picture>
+
+This will bring up a new page that shows the description and cost for that particular event, as well as how many available spaces are left.
 <picture>
 
 ## Creating and editing events
