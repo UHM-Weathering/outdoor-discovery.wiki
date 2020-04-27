@@ -22,7 +22,7 @@ Next, modify line 9 of /includes/database.php to the database connection setting
 At this point, your installation of Outdoor Discovery is complete!  You can access the website by navigating to the server's IP address in your web browser.
 
 ## Making an account
-By default, an admin account is provided.  Email: "admin@hawaii.edu" Password: "asdfASDF1".
+By default, an admin account is provided.  Email: "admin@hawaii.edu" Password: "asdfASDF1".  We recommend that you change these login credentials.
 
 To set up an account, click on the blue 'Sign up today!' button on our home page, pictured below.
 <picture>
