@@ -25,10 +25,10 @@ At this point, your installation of Outdoor Discovery is complete!  You can acce
 By default, an admin account is provided.  Email: "admin@hawaii.edu" Password: "asdfASDF1".  We recommend that you change these login credentials.
 
 To set up an account, click on the blue 'Sign up today!' button on our home page, pictured below.
-![alt text](https://github.com/UHM-Weathering/outdoor-discovery/html/images/homepage "Home")
+![alt text](https://github.com/UHM-Weathering/outdoor-discovery/tree/master/html/images/homepage "Home")
 
 From there, you will be taken to a short form where you will give your email and a suitable password of your choice. Your password must be at least 8 characters long and contain at least 1 uppercase letter, 1 lowercase letter, and 1 digit. When you've completed filling out the fields, simply click the blue 'Register' button.
-![alt text](https://github.com/UHM-Weathering/outdoor-discovery/html/images/signup.PNG "Sign Up")
+![alt text](https://github.com/UHM-Weathering/outdoor-discovery/tree/master/html/images/signup.PNG "Sign Up")
 
 Once you register your account, you will be taken to your profile page, pictured below. To learn more about your profile page, more information is included [below](#viewing-your-profile).
 
